@@ -1,0 +1,19 @@
+# 二进制文件
+codesprite-cli
+codesprite-cli.exe
+*.test
+
+# 输出图片
+*.png
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Go 缓存
+*.out
